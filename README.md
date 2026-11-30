@@ -19,10 +19,27 @@ Storefront · made-to-measure ordering · payments · production floor · stock 
 
 </div>
 
+<p align="center">
+  <img src="docs/assets/storefront-hero.jpg" alt="The Nandana Textile storefront on a laptop and a phone" width="100%">
+</p>
+
 ## Overview
 
 Nandana Textile runs its whole business on one platform. Customers shop online and order made-to-measure garments; the owner manages orders, stock, payments and the production floor; tailors work through their tasks on their phones; and two AI assistants help customers find products and help the owner understand the business, answering only from the shop's own data.
 
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/ai-shopping-assistant.jpg" alt="The AI shopping assistant recommending school uniforms from the live catalogue">
+      <p><b>AI shopping assistant</b><br>Answers in plain language and recommends only products that exist in the catalogue, with their real prices and stock.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/production-board-and-worker-app.jpg" alt="The production board and the worker app showing a customer's measurements">
+      <p><b>From checkout to the cutting table</b><br>Made-to-measure orders become production tasks that carry the customer's measurements; tailors move them forward from their phones.</p>
+    </td>
+  </tr>
+</table>
 
 ## Contents
 
@@ -57,130 +74,21 @@ Nandana Textile runs its whole business on one platform. Customers shop online a
 
 ## Architecture
 
-The platform is three deployable services around one PostgreSQL database: a Next.js web app, a NestJS API that is the only writer, and a FastAPI AI service with read-only access. The diagrams follow the [C4 model](https://c4model.com) and are written in Mermaid, so they render on GitHub and are reviewed like code. The full set, with sequences, state machines, the data model and the delivery pipeline, is in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
+The platform is three deployable services around one PostgreSQL database: a Next.js web app, a NestJS API that is the only writer, and a FastAPI AI service with read-only access. The diagrams follow the [C4 model](https://c4model.com) and Gane & Sarson data flow notation, and are kept as code ([docs/diagrams](docs/diagrams/README.md)). The full set, with deployment, sequences, state machines, the data model and the delivery pipeline, is in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 
 ### System architecture
 
-```mermaid
-flowchart LR
-    browser(["Browser<br/>customers · admin · workers"])
-
-    subgraph platform["Nandana Textile platform"]
-        web["<b>Web app</b><br/>Next.js 16 · React 19<br/>storefront, admin, worker portal"]
-        api["<b>API</b><br/>NestJS 11 · Prisma<br/>business rules, auth, payments,<br/>stock ledger, production"]
-        ai["<b>AI service</b><br/>FastAPI · Python 3.12<br/>assistants, analytics, forecasting"]
-        db[("<b>PostgreSQL 16</b><br/>orders, catalogue, stock ledger,<br/>PII-free analytics views")]
-    end
-
-    subgraph ext["External services"]
-        payhere["PayHere<br/>card payments"]
-        cloudinary["Cloudinary<br/>images"]
-        resend["Resend<br/>email"]
-        groq["Groq<br/>language model"]
-    end
-
-    browser -->|"HTTPS"| web
-    browser -->|"REST /api/v1 · JWT"| api
-    web -->|"/uploads proxy"| api
-    api -->|"SQL · read/write"| db
-    api -->|"HTTP · X-Internal-Key"| ai
-    ai -->|"SQL · read-only role"| db
-    ai -->|"HTTPS"| groq
-    api <-->|"checkout · signed notify"| payhere
-    api -->|"signed upload / delete"| cloudinary
-    api -->|"email"| resend
-
-    classDef person fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
-    classDef container fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
-    classDef store fill:#1e40af,stroke:#1e3a8a,color:#ffffff
-    classDef external fill:#e5e7eb,stroke:#6b7280,color:#111827
-    class browser person
-    class web,api,ai container
-    class db store
-    class payhere,cloudinary,resend,groq external
-```
+<p align="center"><img src="docs/diagrams/system-architecture.svg" alt="System architecture: users reach the Next.js web app and the NestJS API; the API writes to PostgreSQL, calls the FastAPI AI service with an internal key, and uses PayHere, Cloudinary and Resend; the AI service reads PostgreSQL through a read-only role and calls Groq" width="100%"></p>
 
 ### AI service architecture
 
-```mermaid
-flowchart TB
-    api["NestJS API<br/>AI gateway with timeout and fallback"]
-
-    subgraph aisvc["AI service · FastAPI"]
-        guard["Internal-key and role guard<br/>main.py"]
-        subgraph customer["Customer assistant"]
-            retrieval["Full-text retrieval<br/>retrieval.py"]
-            chat["Recommendation prompt<br/>chat.py"]
-            validate["Validate product IDs,<br/>read real price and stock"]
-        end
-        subgraph business["Business assistant"]
-            planner["Tool selection prompt<br/>business.py"]
-            tools["Whitelisted parameterised queries<br/>tools.py"]
-            grounding["Number grounding check<br/>grounding.py"]
-        end
-        subgraph analytics["Analytics"]
-            reports["Trending, slow movers, reorder,<br/>best sellers · analytics.py"]
-            forecast["Holt-Winters forecast<br/>forecasting.py"]
-        end
-        llm["LLM client<br/>Groq · OpenAI-compatible · Anthropic"]
-    end
-
-    db[("PostgreSQL · read-only role<br/>products, categories, inventory,<br/>ai_sales_facts, ai_inventory_facts")]
-    groq["Groq"]
-
-    api -->|"POST /v1/chat/customer"| guard
-    api -->|"POST /v1/chat/business"| guard
-    api -->|"POST /v1/analytics/*"| guard
-    guard --> retrieval --> chat --> validate
-    guard --> planner --> tools --> grounding
-    guard --> reports
-    guard --> forecast
-    chat --> llm
-    planner --> llm
-    llm --> groq
-    retrieval --> db
-    validate --> db
-    tools --> db
-    reports --> db
-    forecast --> db
-
-    classDef external fill:#e5e7eb,stroke:#6b7280,color:#111827
-    classDef store fill:#1e40af,stroke:#1e3a8a,color:#ffffff
-    class api,groq external
-    class db store
-```
+<p align="center"><img src="docs/diagrams/ai-service-architecture.svg" alt="AI service architecture: an internal-key guard in front of the customer assistant, business assistant and analytics, sharing an LLM client; all database access uses a read-only role" width="100%"></p>
 
 The model may only choose among products retrieved from the catalogue, never writes SQL, and every number in a business answer is checked against the data. If the AI service is slow or down, the API falls back to plain catalogue search.
 
 ### Data flow (DFD level 0)
 
-```mermaid
-flowchart LR
-    C["Customer"]
-    O["Shop owner"]
-    W["Worker"]
-    P0(("0<br/>Nandana Textile<br/>platform"))
-    PH["PayHere"]
-    EM["Resend email"]
-    LLM["Groq LLM"]
-
-    C -->|"registration, cart, order,<br/>measurements, chat questions"| P0
-    P0 -->|"catalogue, order status,<br/>invoices, assistant answers"| C
-    O -->|"products, stock adjustments,<br/>order actions, questions"| P0
-    P0 -->|"dashboard, reports, alerts,<br/>business insights"| O
-    W -->|"task progress, QC results"| P0
-    P0 -->|"assigned tasks, measurements"| W
-    P0 -->|"payment request"| PH
-    PH -->|"signed payment notification"| P0
-    P0 -->|"codes, receipts, alerts"| EM
-    P0 -->|"prompt with catalogue facts"| LLM
-    LLM -->|"generated reply"| P0
-
-    classDef entity fill:#e5e7eb,stroke:#374151,color:#111827
-    classDef process fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
-    class C,O,W,PH,EM,LLM entity
-    class P0 process
-```
+<p align="center"><img src="docs/diagrams/dfd-level-0.svg" alt="Level 0 data flow diagram: data flows between the platform and the customer, shop owner, worker, PayHere, Resend and Groq" width="100%"></p>
 
 ### All diagrams
 

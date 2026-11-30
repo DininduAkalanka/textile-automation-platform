@@ -1,0 +1,34 @@
+---
+config:
+  layout: elk
+---
+flowchart TB
+    customer(["<b>Customer</b><br/>shops and orders,<br/>pays, tracks orders"])
+    owner(["<b>Shop owner</b><br/>runs orders, stock,<br/>payments and reports"])
+    worker(["<b>Worker</b><br/>works through<br/>production tasks"])
+
+    platform["<b>Nandana Textile platform</b><br/>storefront · back office · worker portal ·<br/>AI assistants"]
+
+    payhere["PayHere<br/>card payments (LKR)"]
+    resend["Resend<br/>transactional email"]
+    cloudinary["Cloudinary<br/>image storage and delivery"]
+    groq["Groq<br/>language model"]
+    sms["Notify.lk / Text.lk<br/>SMS (optional)"]
+    meta["Meta Graph API<br/>social posting (optional)"]
+
+    customer -->|"browses, orders, pays"| platform
+    owner -->|"manages the business"| platform
+    worker -->|"updates task progress"| platform
+    platform <-->|"checkout · signed payment notification"| payhere
+    platform -->|"codes, receipts, alerts"| resend
+    platform -->|"stores product and review photos"| cloudinary
+    platform -->|"assistant prompts"| groq
+    platform -.->|"verification codes"| sms
+    platform -.->|"product posts"| meta
+
+    classDef person fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+    classDef system fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
+    classDef external fill:#f1f5f9,stroke:#94a3b8,color:#0f172a
+    class customer,owner,worker person
+    class platform system
+    class payhere,resend,cloudinary,groq,sms,meta external

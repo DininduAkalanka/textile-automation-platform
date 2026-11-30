@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="710" viewBox="0 0 1460 710" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Nandana Textile AI service architecture (C4 component view)">
+<title>Nandana Textile AI service architecture (C4 component view)</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="1458.5" height="708.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="40" y="275" width="210" height="130" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="145.0" y="319.0" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">NestJS API</text>
+<text x="145.0" y="337.2" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">AI gateway</text>
+<text x="145.0" y="354.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">timeout and fallback</text>
+<text x="145.0" y="372.3" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">to catalogue search</text>
+<rect x="137.2" y="51.9" width="155.7" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="215" y="64" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">POST /v1/chat/customer</text>
+<rect x="137.2" y="73.9" width="155.7" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="215" y="86" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">POST /v1/chat/business</text>
+<rect x="143.6" y="95.9" width="142.8" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="215" y="108" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">POST /v1/analytics/*</text>
+<rect x="300" y="40" width="820" height="620" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="318" y="66" font-size="14" font-weight="bold" fill="#475569" text-anchor="start">AI service · FastAPI</text>
+<rect x="330" y="85" width="760" height="60" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="710.0" y="111.5" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Internal-key and role guard</text>
+<text x="710.0" y="129.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">main.py · every route except /health</text>
+<path d="M145,275 L145,130 L330,130" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="330" y="185" width="240" height="335" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="450.0" y="211" font-size="14" font-weight="bold" fill="#475569" text-anchor="middle">Customer assistant</text>
+<path d="M450.0,145 L450.0,185" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="348" y="228" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="450.0" y="259.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Full-text retrieval</text>
+<text x="450.0" y="277.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">retrieval.py</text>
+<path d="M450.0,298 L450.0,323" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="348" y="323" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="450.0" y="354.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Recommendation prompt</text>
+<text x="450.0" y="372.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">chat.py</text>
+<path d="M450.0,393 L450.0,418" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="348" y="418" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="450.0" y="449.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Validate IDs, real prices</text>
+<text x="450.0" y="467.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">stock read from the database</text>
+<rect x="590" y="185" width="240" height="335" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="710.0" y="211" font-size="14" font-weight="bold" fill="#475569" text-anchor="middle">Business assistant</text>
+<path d="M710.0,145 L710.0,185" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="608" y="228" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="710.0" y="259.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Tool selection</text>
+<text x="710.0" y="277.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">business.py</text>
+<path d="M710.0,298 L710.0,323" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="608" y="323" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="710.0" y="354.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Whitelisted SQL tools</text>
+<text x="710.0" y="372.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">tools.py</text>
+<path d="M710.0,393 L710.0,418" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="608" y="418" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="710.0" y="449.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Number grounding check</text>
+<text x="710.0" y="467.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">grounding.py</text>
+<rect x="850" y="185" width="240" height="335" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="970.0" y="211" font-size="14" font-weight="bold" fill="#475569" text-anchor="middle">Analytics</text>
+<path d="M970.0,145 L970.0,185" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="868" y="228" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="970.0" y="259.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Trends, slow movers</text>
+<text x="970.0" y="277.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">reorder · analytics.py</text>
+<path d="M970.0,298 L970.0,323" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="868" y="323" width="204" height="70" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="970.0" y="354.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Holt-Winters forecast</text>
+<text x="970.0" y="372.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">forecasting.py</text>
+<rect x="330" y="560" width="500" height="70" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="580.0" y="591.6" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">LLM client · llm.py</text>
+<text x="580.0" y="609.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">Groq · OpenAI-compatible · Anthropic</text>
+<path d="M450,520 L450,560" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M710,520 L710,560" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M1170,164 A130.0,14 0 0 1 1430,164 V316 A130.0,14 0 0 1 1170,316 Z" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<ellipse cx="1300.0" cy="164" rx="130.0" ry="14" fill="#2dd4bf" fill-opacity="0.35" stroke="#115e59" stroke-width="1.5"/>
+<text x="1300.0" y="226.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">PostgreSQL</text>
+<text x="1300.0" y="244.2" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">read-only role</text>
+<text x="1300.0" y="261.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">products · categories · inventory</text>
+<text x="1300.0" y="279.3" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">ai_sales_facts · ai_inventory_facts</text>
+<path d="M1090,352 L1135,352 L1135,240 L1170,240" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="1086.1" y="287.9" width="97.7" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="1135" y="300" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">read-only SQL</text>
+<rect x="1170" y="560" width="260" height="70" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1300.0" y="591.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Groq</text>
+<text x="1300.0" y="609.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">hosted language model</text>
+<path d="M830,595 L1170,595" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="890.0" y="568.9" width="220.1" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="1000" y="581" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">prompt with retrieved facts only</text>
+<text x="1300" y="385" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">The model chooses only among</text>
+<text x="1300" y="404" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">retrieved products, never writes</text>
+<text x="1300" y="423" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">SQL, and every figure is checked</text>
+<text x="1300" y="442" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">against the query results.</text>
+<rect x="330" y="676" width="16" height="16" rx="3" fill="#1e3a8a" stroke="#1e3a8a"/>
+<text x="354" y="689" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Service part</text>
+<rect x="466" y="676" width="16" height="16" rx="3" fill="#eff6ff" stroke="#60a5fa"/>
+<text x="490" y="689" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Processing step</text>
+<rect x="623" y="676" width="16" height="16" rx="3" fill="#0f766e" stroke="#115e59"/>
+<text x="647" y="689" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Data store</text>
+<rect x="745" y="676" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="769" y="689" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">External system</text>
+</svg>

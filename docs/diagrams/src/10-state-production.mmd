@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> CUTTING: order confirmed
+    CUTTING --> STITCHING: send to next stage
+    STITCHING --> FINISHING: send to next stage
+    FINISHING --> QUALITY_CHECK: send to next stage
+    QUALITY_CHECK --> FINISHING: fail QC (reason required)
+    QUALITY_CHECK --> [*]: pass QC
