@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="800" viewBox="0 0 1540 800" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Nandana Textile data flow diagram, level 1">
+<title>Nandana Textile data flow diagram, level 1</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="1538.5" height="798.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="30" y="130" width="160" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="110.0" y="175.3" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Customer</text>
+<rect x="30" y="410" width="160" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="110.0" y="455.3" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Shop owner</text>
+<rect x="1340" y="130" width="160" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1420.0" y="175.3" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">PayHere</text>
+<rect x="1340" y="410" width="160" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1420.0" y="455.3" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Worker</text>
+<rect x="300" y="125" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="300" y1="151" x2="500" y2="151" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="400.0" y="143" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">1</text>
+<text x="400.0" y="178.5" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Accounts and</text>
+<text x="400.0" y="197.4" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">authentication</text>
+<rect x="650" y="125" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="650" y1="151" x2="850" y2="151" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="750.0" y="143" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">3</text>
+<text x="750.0" y="188.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Orders</text>
+<rect x="1000" y="125" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="1000" y1="151" x2="1200" y2="151" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="1100.0" y="143" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">4</text>
+<text x="1100.0" y="188.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Payments</text>
+<rect x="300" y="405" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="300" y1="431" x2="500" y2="431" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="400.0" y="423" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">6</text>
+<text x="400.0" y="458.5" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">AI assistance</text>
+<text x="400.0" y="477.4" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">and analytics</text>
+<rect x="650" y="405" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="650" y1="431" x2="850" y2="431" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="750.0" y="423" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">2</text>
+<text x="750.0" y="458.5" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Catalogue</text>
+<text x="750.0" y="477.4" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">and stock</text>
+<rect x="1000" y="405" width="200" height="90" rx="12" fill="#1e3a8a" stroke="#1e3a8a"/>
+<line x1="1000" y1="431" x2="1200" y2="431" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="1100.0" y="423" font-size="13" font-weight="bold" fill="#bfdbfe" text-anchor="middle">5</text>
+<text x="1100.0" y="468.0" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Production</text>
+<rect x="310" y="280" width="180" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M490,280 H310 V320 H490" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="350" y1="280" x2="350" y2="320" stroke="#0f766e" stroke-width="1.6"/>
+<text x="330" y="305.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D1</text>
+<text x="420.0" y="305.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Users and sessions</text>
+<rect x="760" y="280" width="180" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M940,280 H760 V320 H940" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="800" y1="280" x2="800" y2="320" stroke="#0f766e" stroke-width="1.6"/>
+<text x="780" y="305.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D3</text>
+<text x="870.0" y="305.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Orders and items</text>
+<rect x="960" y="280" width="170" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M1130,280 H960 V320 H1130" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="1000" y1="280" x2="1000" y2="320" stroke="#0f766e" stroke-width="1.6"/>
+<text x="980" y="305.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D4</text>
+<text x="1065.0" y="305.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Payments</text>
+<rect x="300" y="560" width="140" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M440,560 H300 V600 H440" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="340" y1="560" x2="340" y2="600" stroke="#0f766e" stroke-width="1.6"/>
+<text x="320" y="585.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D6</text>
+<text x="390.0" y="585.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Sales views</text>
+<rect x="720" y="560" width="180" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M900,560 H720 V600 H900" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="760" y1="560" x2="760" y2="600" stroke="#0f766e" stroke-width="1.6"/>
+<text x="740" y="585.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D2</text>
+<text x="830.0" y="585.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Products, stock</text>
+<rect x="1010" y="560" width="180" height="40" fill="#ccfbf1" stroke="none"/>
+<path d="M1190,560 H1010 V600 H1190" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="1050" y1="560" x2="1050" y2="600" stroke="#0f766e" stroke-width="1.6"/>
+<text x="1030" y="585.0" font-size="13" font-weight="bold" fill="#0f766e" text-anchor="middle">D5</text>
+<text x="1120.0" y="585.0" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">Production tasks</text>
+<rect x="380" y="640" width="170" height="60" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="465.0" y="675.3" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Groq LLM</text>
+<path d="M190,170 L300,170" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="215.5" y="143.9" width="59.1" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="245" y="156" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">sign-in</text>
+<path d="M110,130 L110,60 L760,60 L760,125" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="328.5" y="46.9" width="203.0" height="19.4" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="430" y="60" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">cart, address, measurements</text>
+<path d="M150,210 L150,375 L360,375 L360,405" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="188.5" y="361.9" width="133.0" height="19.4" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="255" y="375" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">shopping question</text>
+<path d="M190,450 L300,450" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="209.0" y="423.9" width="72.0" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="245" y="436" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">questions</text>
+<path d="M110,490 L110,740 L950,740 L950,470 L850,470" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="428.5" y="726.9" width="203.0" height="19.4" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="530" y="740" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">products, stock adjustments</text>
+<path d="M400,215 L400,280" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M820,215 L820,280" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M1040,215 L1040,280" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M800,495 L800,560" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M1100,495 L1100,560" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M360,560 L360,495" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="317.6" y="519.9" width="84.8" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="360" y="532" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">sales facts</text>
+<path d="M720,580 L600,580 L600,470 L500,470" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="541.5" y="512.9" width="117.0" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="600" y="525" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">catalogue, stock</text>
+<path d="M455,495 L455,640" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="475.5" y="602.9" width="59.1" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="505" y="615" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">prompts</text>
+<path d="M700,215 L700,405" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="615.7" y="237.9" width="168.6" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="700" y="250" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">reserve or release stock</text>
+<path d="M850,170 L1000,170" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="869.7" y="143.9" width="110.6" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="925" y="156" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">payment request</text>
+<path d="M1200,170 L1340,170" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="1208.3" y="143.9" width="123.5" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="1270" y="156" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">checkout · notify</text>
+<path d="M1180,215 L1180,405" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="1124.7" y="349.9" width="110.6" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="1180" y="362" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">confirmed order</text>
+<path d="M1340,450 L1200,450" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="1201.8" y="423.9" width="136.4" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="1270" y="436" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">start, complete, QC</text>
+<path d="M1000,425 L960,425 L960,345 L870,345 L870,320" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="874.7" y="372.9" width="110.6" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="930" y="385" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">completed order</text>
+<rect x="560" y="773" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="584" y="786" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">External entity</text>
+<rect x="717" y="773" width="16" height="16" rx="3" fill="#1e3a8a" stroke="#1e3a8a"/>
+<text x="741" y="786" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Process</text>
+<rect x="818" y="773" width="16" height="16" rx="3" fill="#ccfbf1" stroke="#0f766e"/>
+<text x="842" y="786" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Data store</text>
+</svg>

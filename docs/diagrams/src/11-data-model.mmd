@@ -1,0 +1,18 @@
+erDiagram
+    USER ||--o{ ORDER : places
+    USER ||--o{ CUSTOMER_MEASUREMENT : saves
+    USER ||--o| WORKER : "is a"
+    USER ||--o{ REVIEW : writes
+    CATEGORY ||--o{ CATEGORY : contains
+    CATEGORY ||--o{ PRODUCT : groups
+    PRODUCT ||--|| INVENTORY : "stocked as"
+    INVENTORY ||--o{ INVENTORY_MOVEMENT : "changed by"
+    PRODUCT ||--o{ ORDER_ITEM : "sold as"
+    PRODUCT ||--o{ REVIEW : receives
+    ORDER ||--|{ ORDER_ITEM : contains
+    ORDER ||--o| PAYMENT : "paid by"
+    PAYMENT ||--o{ INSTALLMENT : "split into"
+    ORDER ||--o{ ORDER_STATUS_HISTORY : records
+    ORDER ||--o{ INVENTORY_MOVEMENT : causes
+    ORDER_ITEM ||--o| PRODUCTION_TASK : "made by"
+    WORKER ||--o{ PRODUCTION_TASK : "assigned to"

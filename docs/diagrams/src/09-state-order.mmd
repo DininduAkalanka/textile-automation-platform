@@ -1,0 +1,13 @@
+stateDiagram-v2
+    [*] --> PENDING: order placed
+    PENDING --> CONFIRMED: payment confirmed / cash on delivery placed
+    PENDING --> CANCELLED: cancelled, or unpaid for 30 minutes
+    CONFIRMED --> IN_PRODUCTION: tailoring work starts
+    CONFIRMED --> COMPLETED: mark fulfilled (no tailoring work)
+    CONFIRMED --> CANCELLED: cancelled before production
+    IN_PRODUCTION --> QUALITY_CHECK: garments reach inspection
+    QUALITY_CHECK --> IN_PRODUCTION: QC failure, rework
+    QUALITY_CHECK --> COMPLETED: every task passes QC
+    COMPLETED --> DELIVERED: mark delivered
+    DELIVERED --> [*]
+    CANCELLED --> [*]

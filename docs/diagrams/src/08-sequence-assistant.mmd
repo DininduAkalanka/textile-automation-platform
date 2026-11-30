@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    actor C as Customer browser
+    participant A as API
+    participant AI as AI service
+    participant DB as PostgreSQL (read-only)
+    participant L as Groq LLM
+
+    C->>A: Chat message
+    A->>AI: POST /v1/chat/customer with X-Internal-Key
+    AI->>DB: Full-text search for candidate products
+    AI->>L: Question with candidate products only
+    L-->>AI: Reply and chosen product IDs
+    AI->>DB: Drop unknown IDs, read real price and stock
+    AI-->>A: Grounded reply with product cards
+    A-->>C: Reply
+    Note over A,AI: On timeout or error the API answers<br/>with a plain catalogue search instead.

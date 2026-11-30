@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="680" viewBox="0 0 1150 680" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Nandana Textile production deployment">
+<title>Nandana Textile production deployment</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="1148.5" height="678.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="30" y="260" width="150" height="90" rx="45" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="105.0" y="301.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Users</text>
+<text x="105.0" y="319.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">web and mobile</text>
+<rect x="220" y="70" width="250" height="240" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="238" y="96" font-size="14" font-weight="bold" fill="#475569" text-anchor="start">Vercel</text>
+<rect x="240" y="115" width="210" height="80" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="345.0" y="151.5" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Edge network</text>
+<text x="345.0" y="169.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">CDN · HTTPS</text>
+<rect x="240" y="215" width="210" height="80" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="345.0" y="251.6" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Next.js app</text>
+<text x="345.0" y="269.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">storefront · admin</text>
+<path d="M345,195 L345,215" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="520" y="70" width="270" height="400" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="538" y="96" font-size="14" font-weight="bold" fill="#475569" text-anchor="start">Render</text>
+<rect x="540" y="120" width="230" height="90" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="655.0" y="161.5" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">API web service</text>
+<text x="655.0" y="179.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">Docker · backend/Dockerfile</text>
+<rect x="540" y="330" width="230" height="90" rx="8" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="655.0" y="371.6" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">AI web service</text>
+<text x="655.0" y="389.7" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">Docker · ai/Dockerfile</text>
+<path d="M655,210 L655,330" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="602.9" y="262.9" width="104.2" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="655" y="275" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">X-Internal-Key</text>
+<rect x="220" y="340" width="250" height="230" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="238" y="366" font-size="14" font-weight="bold" fill="#475569" text-anchor="start">Neon</text>
+<path d="M250,399 A95.0,14 0 0 1 440,399 V531 A95.0,14 0 0 1 250,531 Z" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<ellipse cx="345.0" cy="399" rx="95.0" ry="14" fill="#2dd4bf" fill-opacity="0.35" stroke="#115e59" stroke-width="1.5"/>
+<text x="345.0" y="459.8" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">PostgreSQL 16</text>
+<text x="345.0" y="478.0" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">pooled and direct</text>
+<text x="345.0" y="495.5" font-size="13" font-weight="normal" fill="#ffffff" text-anchor="middle">connections</text>
+<rect x="850" y="70" width="270" height="400" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="868" y="96" font-size="14" font-weight="bold" fill="#475569" text-anchor="start">Managed services</text>
+<rect x="870" y="105" width="230" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="985.0" y="133.5" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">PayHere</text>
+<text x="985.0" y="151.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">card payments</text>
+<rect x="870" y="195" width="230" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="985.0" y="223.5" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Cloudinary</text>
+<text x="985.0" y="241.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">images</text>
+<rect x="870" y="285" width="230" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="985.0" y="313.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Resend</text>
+<text x="985.0" y="331.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">email</text>
+<rect x="870" y="375" width="230" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="985.0" y="403.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Groq</text>
+<text x="985.0" y="421.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">language model</text>
+<rect x="540" y="560" width="230" height="70" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655.0" y="591.6" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">cron-job.org</text>
+<text x="655.0" y="609.7" font-size="13" font-weight="normal" fill="#0f172a" text-anchor="middle">keep-alive pings</text>
+<path d="M180,290 L205,290 L205,155 L240,155" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="181.9" y="217.9" width="46.2" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="205" y="230" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">HTTPS</text>
+<path d="M105,260 L105,40 L655,40 L655,120" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="341.5" y="26.9" width="77.0" height="19.4" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="380" y="40" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">API calls</text>
+<path d="M540,190 L495,190 L495,465 L440,465" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="478.3" y="317.9" width="33.3" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="495" y="330" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">SQL</text>
+<path d="M630,420 L630,505 L440,505" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="499.0" y="492.9" width="72.0" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="535" y="505" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">read-only</text>
+<path d="M770,137 L870,137" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M770,165 L815,165 L815,227 L870,227" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M770,195 L795,195 L795,317 L870,317" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M770,407 L870,407" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M720,560 L720,470" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="696.9" y="502.9" width="46.2" height="17.8" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="720" y="515" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">pings</text>
+<rect x="330" y="648" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb"/>
+<text x="354" y="661" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Users</text>
+<rect x="417" y="648" width="16" height="16" rx="3" fill="#1e3a8a" stroke="#1e3a8a"/>
+<text x="441" y="661" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Deployed unit</text>
+<rect x="560" y="648" width="16" height="16" rx="3" fill="#0f766e" stroke="#115e59"/>
+<text x="584" y="661" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Database</text>
+<rect x="668" y="648" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="692" y="661" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">External service</text>
+</svg>

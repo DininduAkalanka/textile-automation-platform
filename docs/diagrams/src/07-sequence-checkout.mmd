@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    actor C as Customer browser
+    participant A as API
+    participant DB as PostgreSQL
+    participant PH as PayHere
+    participant E as Resend
+
+    C->>A: Place order (cart, address, measurements)
+    A->>DB: Lock stock rows, write RESERVE movements, create PENDING order
+    A-->>C: Order created
+    C->>A: Start card payment
+    A-->>C: Checkout fields signed with the merchant secret
+    C->>PH: Redirect to PayHere checkout
+    PH->>A: Server-to-server payment notification
+    A->>A: Verify signature and amount, ignore duplicates
+    A->>DB: Payment COMPLETED, order CONFIRMED, SALE movements, production tasks
+    A->>E: Receipt with invoice, new-order alert to the owner
+    PH-->>C: Return to the payment result page
+    Note over A,DB: An order left unpaid for 30 minutes is cancelled<br/>automatically and its stock released.
